@@ -1,0 +1,1176 @@
+{
+"fetched": "2026-12-12",
+"source": "CBS Sports",
+"players": {
+"troy terry": {
+"n": "Troy Terry",
+"t": "ANA",
+"pos": "RW",
+"status": "O",
+"what": "Lower Body",
+"since": "2026-12-10",
+"note": "Expected to be out until at least Dec 27",
+"ret": "2026-12-27"
+},
+"tim washe": {
+"n": "Tim Washe",
+"t": "ANA",
+"pos": "C",
+"status": "IR",
+"what": "Hamstring",
+"since": "2026-12-09",
+"note": "IR. Expected to be out until at least Dec 27",
+"ret": "2026-12-27"
+},
+"will borgen": {
+"n": "Will Borgen",
+"t": "BOS",
+"pos": "D",
+"status": "DTD",
+"what": "Illness",
+"since": "2026-12-11",
+"note": "Day-to-Day",
+"ret": ""
+},
+"tanner jeannot": {
+"n": "Tanner Jeannot",
+"t": "BOS",
+"pos": "LW",
+"status": "DTD",
+"what": "Illness",
+"since": "2026-12-11",
+"note": "Day-to-Day",
+"ret": ""
+},
+"nikita zadorov": {
+"n": "Nikita Zadorov",
+"t": "BOS",
+"pos": "D",
+"status": "DTD",
+"what": "Upper Body",
+"since": "2026-12-10",
+"note": "Day-to-Day",
+"ret": ""
+},
+"david pastrnak": {
+"n": "David Pastrnak",
+"t": "BOS",
+"pos": "RW",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-09",
+"note": "IR. Expected to be out until at least Dec 17",
+"ret": "2026-12-17"
+},
+"elias lindholm": {
+"n": "Elias Lindholm",
+"t": "BOS",
+"pos": "C",
+"status": "IR",
+"what": "Wrist",
+"since": "2026-12-01",
+"note": "IR. Expected to be out until at least Apr 1",
+"ret": "2027-04-01"
+},
+"josh norris": {
+"n": "Josh Norris",
+"t": "BUF",
+"pos": "C",
+"status": "DTD",
+"what": "Illness",
+"since": "2026-12-11",
+"note": "Day-to-Day",
+"ret": ""
+},
+"matt grzelcyk": {
+"n": "Matt Grzelcyk",
+"t": "BUF",
+"pos": "D",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-10",
+"note": "IR. Expected to be out until at least Dec 20",
+"ret": "2026-12-20"
+},
+"mattias samuelsson": {
+"n": "Mattias Samuelsson",
+"t": "BUF",
+"pos": "D",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-05",
+"note": "IR. Expected to be out until at least Jan 4",
+"ret": "2027-01-04"
+},
+"noah ostlund": {
+"n": "Noah Ostlund",
+"t": "BUF",
+"pos": "C",
+"status": "IR",
+"what": "Undisclosed",
+"since": "2026-11-27",
+"note": "IR. Expected to be out until at least Jan 2",
+"ret": "2027-01-02"
+},
+"brennan othmann": {
+"n": "Brennan Othmann",
+"t": "CGY",
+"pos": "LW",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-12-07",
+"note": "IR. Expected to be out until at least Dec 26",
+"ret": "2026-12-26"
+},
+"jonathan huberdeau": {
+"n": "Jonathan Huberdeau",
+"t": "CGY",
+"pos": "LW",
+"status": "IR",
+"what": "Undisclosed",
+"since": "2026-12-01",
+"note": "IR. Expected to be out until at least Dec 15",
+"ret": "2026-12-15"
+},
+"kevin bahl": {
+"n": "Kevin Bahl",
+"t": "CGY",
+"pos": "D",
+"status": "IR",
+"what": "Achilles",
+"since": "2026-11-08",
+"note": "IR. Expected to be out until at least Sep 15",
+"ret": "2027-09-15"
+},
+"nikolaj ehlers": {
+"n": "Nikolaj Ehlers",
+"t": "CAR",
+"pos": "LW",
+"status": "O",
+"what": "Lower Body",
+"since": "2026-12-11",
+"note": "Expected to be out until at least Dec 13",
+"ret": "2026-12-13"
+},
+"tyler bertuzzi": {
+"n": "Tyler Bertuzzi",
+"t": "CHI",
+"pos": "LW",
+"status": "DTD",
+"what": "Undisclosed",
+"since": "2026-12-11",
+"note": "Day-to-Day",
+"ret": ""
+},
+"kevin korchinski": {
+"n": "Kevin Korchinski",
+"t": "CHI",
+"pos": "D",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-12-08",
+"note": "IR. Expected to be out until at least Dec 12",
+"ret": "2026-12-12"
+},
+"bowen byram": {
+"n": "Bowen Byram",
+"t": "CHI",
+"pos": "D",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-12-07",
+"note": "IR. Expected to be out until at least Dec 27",
+"ret": "2026-12-27"
+},
+"patrick kane": {
+"n": "Patrick Kane",
+"t": "CHI",
+"pos": "RW",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-06",
+"note": "IR. Expected to be out until at least Dec 12",
+"ret": "2026-12-12"
+},
+"connor bedard": {
+"n": "Connor Bedard",
+"t": "CHI",
+"pos": "C",
+"status": "IR",
+"what": "Shoulder",
+"since": "2026-11-23",
+"note": "IR. Expected to be out until at least Mar 23",
+"ret": "2027-03-23"
+},
+"scott wedgewood": {
+"n": "Scott Wedgewood",
+"t": "COL",
+"pos": "G",
+"status": "O",
+"what": "Lower Body",
+"since": "2026-12-10",
+"note": "Expected to be out until at least Dec 14",
+"ret": "2026-12-14"
+},
+"mackenzie blackwood": {
+"n": "MacKenzie Blackwood",
+"t": "COL",
+"pos": "G",
+"status": "O",
+"what": "Ankle",
+"since": "2026-12-05",
+"note": "Expected to be out until at least Dec 14",
+"ret": "2026-12-14"
+},
+"zachary l heureux": {
+"n": "Zachary L'Heureux",
+"t": "COL",
+"pos": "LW",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-12-01",
+"note": "IR. Expected to be out until at least Dec 27",
+"ret": "2026-12-27"
+},
+"nathan mackinnon": {
+"n": "Nathan MacKinnon",
+"t": "COL",
+"pos": "C",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-11-28",
+"note": "IR. Expected to be out until at least Feb 13",
+"ret": "2027-02-13"
+},
+"josh manson": {
+"n": "Josh Manson",
+"t": "COL",
+"pos": "D",
+"status": "IR",
+"what": "Ankle",
+"since": "2026-11-09",
+"note": "IR. Expected to be out until at least Dec 27",
+"ret": "2026-12-27"
+},
+"mathieu olivier": {
+"n": "Mathieu Olivier",
+"t": "CBJ",
+"pos": "RW",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-12-11",
+"note": "IR. Expected to be out until at least Dec 22",
+"ret": "2026-12-22"
+},
+"kyle capobianco": {
+"n": "Kyle Capobianco",
+"t": "DAL",
+"pos": "D",
+"status": "IR",
+"what": "Leg",
+"since": "2026-12-08",
+"note": "IR. Expected to be out until at least Dec 20",
+"ret": "2026-12-20"
+},
+"matt duchene": {
+"n": "Matt Duchene",
+"t": "DAL",
+"pos": "C",
+"status": "IR",
+"what": "Abdomen",
+"since": "2026-12-07",
+"note": "IR. Expected to be out until at least Jan 12",
+"ret": "2027-01-12"
+},
+"lian bichsel": {
+"n": "Lian Bichsel",
+"t": "DAL",
+"pos": "D",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-07",
+"note": "IR. Expected to be out until at least Dec 27",
+"ret": "2026-12-27"
+},
+"radek faksa": {
+"n": "Radek Faksa",
+"t": "DAL",
+"pos": "C",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-07",
+"note": "IR. Expected to be out until at least Feb 8",
+"ret": "2027-02-08"
+},
+"mason appleton": {
+"n": "Mason Appleton",
+"t": "DET",
+"pos": "C",
+"status": "IR",
+"what": "Undisclosed",
+"since": "2026-12-09",
+"note": "IR. Expected to be out until at least Dec 12",
+"ret": "2026-12-12"
+},
+"sam montembeault": {
+"n": "Sam Montembeault",
+"t": "DET",
+"pos": "G",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-09",
+"note": "IR. Expected to be out until at least Dec 12",
+"ret": "2026-12-12"
+},
+"michael rasmussen": {
+"n": "Michael Rasmussen",
+"t": "DET",
+"pos": "C",
+"status": "O",
+"what": "Lower Body",
+"since": "2026-12-07",
+"note": "Expected to be out until at least Dec 15",
+"ret": "2026-12-15"
+},
+"connor murphy": {
+"n": "Connor Murphy",
+"t": "EDM",
+"pos": "D",
+"status": "DTD",
+"what": "Leg",
+"since": "2026-12-10",
+"note": "Day-to-Day",
+"ret": ""
+},
+"zach hyman": {
+"n": "Zach Hyman",
+"t": "EDM",
+"pos": "LW",
+"status": "IR",
+"what": "Impaired Vision",
+"since": "2026-12-05",
+"note": "IR. Expected to be out until at least Dec 12",
+"ret": "2026-12-12"
+},
+"frederik andersen": {
+"n": "Frederik Andersen",
+"t": "EDM",
+"pos": "G",
+"status": "IR",
+"what": "Knee",
+"since": "2026-12-01",
+"note": "IR. Expected to be out until at least Jan 30",
+"ret": "2027-01-30"
+},
+"filip hallander": {
+"n": "Filip Hallander",
+"t": "EDM",
+"pos": "C",
+"status": "IR",
+"what": "Knee",
+"since": "2026-11-28",
+"note": "IR. Expected to be out until at least Dec 17",
+"ret": "2026-12-17"
+},
+"mattias janmark": {
+"n": "Mattias Janmark",
+"t": "EDM",
+"pos": "C",
+"status": "IR",
+"what": "Undisclosed",
+"since": "2026-11-28",
+"note": "IR. Expected to be out until at least Dec 27",
+"ret": "2026-12-27"
+},
+"garnet hathaway": {
+"n": "Garnet Hathaway",
+"t": "FLA",
+"pos": "RW",
+"status": "DTD",
+"what": "Lower Body",
+"since": "2026-12-11",
+"note": "Day-to-Day",
+"ret": ""
+},
+"lars eller": {
+"n": "Lars Eller",
+"t": "FLA",
+"pos": "C",
+"status": "DTD",
+"what": "Undisclosed",
+"since": "2026-12-11",
+"note": "Day-to-Day",
+"ret": ""
+},
+"jonah gadjovich": {
+"n": "Jonah Gadjovich",
+"t": "FLA",
+"pos": "LW",
+"status": "IR",
+"what": "Neck",
+"since": "2026-11-22",
+"note": "IR. Expected to be out until at least Dec 12",
+"ret": "2026-12-12"
+},
+"quinton byfield": {
+"n": "Quinton Byfield",
+"t": "LA",
+"pos": "RW",
+"status": "O",
+"what": "Undisclosed",
+"since": "2026-12-11",
+"note": "Expected to be out until at least Dec 12",
+"ret": "2026-12-12"
+},
+"nick foligno": {
+"n": "Nick Foligno",
+"t": "MIN",
+"pos": "LW",
+"status": "O",
+"what": "Personal",
+"since": "2026-12-11",
+"note": "Expected to be out until at least Dec 15",
+"ret": "2026-12-15"
+},
+"jonas brodin": {
+"n": "Jonas Brodin",
+"t": "MIN",
+"pos": "D",
+"status": "O",
+"what": "Lower Body",
+"since": "2026-12-10",
+"note": "Expected to be out until at least Dec 15",
+"ret": "2026-12-15"
+},
+"olli maatta": {
+"n": "Olli Maatta",
+"t": "MIN",
+"pos": "D",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-12-10",
+"note": "IR. Expected to be out until at least Dec 15",
+"ret": "2026-12-15"
+},
+"yakov trenin": {
+"n": "Yakov Trenin",
+"t": "MIN",
+"pos": "C",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-08",
+"note": "IR. Expected to be out until at least Dec 26",
+"ret": "2026-12-26"
+},
+"alexandre texier": {
+"n": "Alexandre Texier",
+"t": "MTL",
+"pos": "LW",
+"status": "DTD",
+"what": "Illness",
+"since": "2026-12-11",
+"note": "Day-to-Day",
+"ret": ""
+},
+"ivan demidov": {
+"n": "Ivan Demidov",
+"t": "MTL",
+"pos": "RW",
+"status": "O",
+"what": "Undisclosed",
+"since": "2026-12-11",
+"note": "Expected to be out until at least Dec 14",
+"ret": "2026-12-14"
+},
+"david reinbacher": {
+"n": "David Reinbacher",
+"t": "MTL",
+"pos": "D",
+"status": "DTD",
+"what": "Illness",
+"since": "2026-12-11",
+"note": "Day-to-Day",
+"ret": ""
+},
+"kaiden guhle": {
+"n": "Kaiden Guhle",
+"t": "MTL",
+"pos": "D",
+"status": "O",
+"what": "Upper Body",
+"since": "2026-12-11",
+"note": "Expected to be out until at least Dec 14",
+"ret": "2026-12-14"
+},
+"zack bolduc": {
+"n": "Zack Bolduc",
+"t": "MTL",
+"pos": "RW",
+"status": "IR",
+"what": "Undisclosed",
+"since": "2026-12-10",
+"note": "IR. Expected to be out until at least Dec 14",
+"ret": "2026-12-14"
+},
+"chris kreider": {
+"n": "Chris Kreider",
+"t": "MTL",
+"pos": "LW",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-10",
+"note": "IR. Expected to be out until at least Jan 2",
+"ret": "2027-01-02"
+},
+"brett pesce": {
+"n": "Brett Pesce",
+"t": "NJ",
+"pos": "D",
+"status": "IR",
+"what": "Neck",
+"since": "2026-12-11",
+"note": "IR. Expected to be out until at least Jan 30",
+"ret": "2027-01-30"
+},
+"evan rodrigues": {
+"n": "Evan Rodrigues",
+"t": "NJ",
+"pos": "C",
+"status": "O",
+"what": "Undisclosed",
+"since": "2026-12-11",
+"note": "Expected to be out until at least Dec 15",
+"ret": "2026-12-15"
+},
+"cody glass": {
+"n": "Cody Glass",
+"t": "NJ",
+"pos": "C",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-11",
+"note": "IR. Expected to be out until at least Dec 26",
+"ret": "2026-12-26"
+},
+"jesper bratt": {
+"n": "Jesper Bratt",
+"t": "NJ",
+"pos": "LW",
+"status": "IR",
+"what": "Face",
+"since": "2026-12-09",
+"note": "IR. Expected to be out until at least Dec 15",
+"ret": "2026-12-15"
+},
+"johnathan kovacevic": {
+"n": "Johnathan Kovacevic",
+"t": "NJ",
+"pos": "D",
+"status": "IR",
+"what": "Ankle",
+"since": "2026-12-04",
+"note": "IR. Expected to be out until at least Dec 26",
+"ret": "2026-12-26"
+},
+"ryan pulock": {
+"n": "Ryan Pulock",
+"t": "NYI",
+"pos": "D",
+"status": "O",
+"what": "Shoulder",
+"since": "2026-12-10",
+"note": "Expected to be out until at least Dec 15",
+"ret": "2026-12-15"
+},
+"kyle palmieri": {
+"n": "Kyle Palmieri",
+"t": "NYI",
+"pos": "C",
+"status": "IR",
+"what": "Knee",
+"since": "2026-11-30",
+"note": "IR. Expected to be out until at least Sep 15",
+"ret": "2027-09-15"
+},
+"anthony duclair": {
+"n": "Anthony Duclair",
+"t": "NYI",
+"pos": "LW",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-11-29",
+"note": "IR. Expected to be out until at least Dec 30",
+"ret": "2026-12-30"
+},
+"alexander romanov": {
+"n": "Alexander Romanov",
+"t": "NYI",
+"pos": "D",
+"status": "IR",
+"what": "Knee",
+"since": "2026-10-19",
+"note": "IR. Expected to be out until at least Apr 8",
+"ret": "2027-04-08"
+},
+"eeli tolvanen": {
+"n": "Eeli Tolvanen",
+"t": "NYR",
+"pos": "RW",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-10",
+"note": "IR. Expected to be out until at least Apr 1",
+"ret": "2027-04-01"
+},
+"pavel dorofeyev": {
+"n": "Pavel Dorofeyev",
+"t": "NYR",
+"pos": "RW",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-05",
+"note": "IR. Expected to be out until at least Dec 27",
+"ret": "2026-12-27"
+},
+"gabe perreault": {
+"n": "Gabe Perreault",
+"t": "NYR",
+"pos": "RW",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-11-26",
+"note": "IR. Expected to be out until at least Dec 31",
+"ret": "2026-12-31"
+},
+"alberts smits": {
+"n": "Alberts Smits",
+"t": "NYR",
+"pos": "D",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-11-21",
+"note": "IR. Expected to be out until at least Jan 30",
+"ret": "2027-01-30"
+},
+"oliver bjorkstrand": {
+"n": "Oliver Bjorkstrand",
+"t": "NYR",
+"pos": "RW",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-11-21",
+"note": "IR. Expected to be out until at least Jan 30",
+"ret": "2027-01-30"
+},
+"joseph veleno": {
+"n": "Joseph Veleno",
+"t": "NYR",
+"pos": "C",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-11-20",
+"note": "IR. Expected to be out until at least Dec 27",
+"ret": "2026-12-27"
+},
+"igor shesterkin": {
+"n": "Igor Shesterkin",
+"t": "NYR",
+"pos": "G",
+"status": "IR",
+"what": "Knee",
+"since": "2026-10-11",
+"note": "IR. Expected to be out until at least Sep 15",
+"ret": "2027-09-15"
+},
+"adam sykora": {
+"n": "Adam Sykora",
+"t": "NYR",
+"pos": "LW",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-09-28",
+"note": "IR. Expected to be out until at least Jan 25",
+"ret": "2027-01-25"
+},
+"warren foegele": {
+"n": "Warren Foegele",
+"t": "OTT",
+"pos": "LW",
+"status": "IR",
+"what": "Jaw",
+"since": "2026-12-07",
+"note": "IR. Expected to be out until at least Jan 18",
+"ret": "2027-01-18"
+},
+"william eklund": {
+"n": "William Eklund",
+"t": "OTT",
+"pos": "LW",
+"status": "IR",
+"what": "Ankle",
+"since": "2026-12-02",
+"note": "IR. Expected to be out until at least Dec 27",
+"ret": "2026-12-27"
+},
+"porter martone": {
+"n": "Porter Martone",
+"t": "PHI",
+"pos": "RW",
+"status": "O",
+"what": "Illness",
+"since": "2026-12-11",
+"note": "Expected to be out until at least Dec 14",
+"ret": "2026-12-14"
+},
+"dan vladar": {
+"n": "Dan Vladar",
+"t": "PHI",
+"pos": "G",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-07",
+"note": "IR. Expected to be out until at least Jan 3",
+"ret": "2027-01-03"
+},
+"nikita grebenkin": {
+"n": "Nikita Grebenkin",
+"t": "PHI",
+"pos": "RW",
+"status": "IR",
+"what": "Back",
+"since": "2026-10-10",
+"note": "IR. Expected to be out until at least Feb 13",
+"ret": "2027-02-13"
+},
+"trevor van riemsdyk": {
+"n": "Trevor van Riemsdyk",
+"t": "PIT",
+"pos": "D",
+"status": "DTD",
+"what": "Lower Body",
+"since": "2026-12-11",
+"note": "Day-to-Day",
+"ret": ""
+},
+"egor chinakhov": {
+"n": "Egor Chinakhov",
+"t": "PIT",
+"pos": "RW",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-10",
+"note": "IR. Expected to be out until at least Dec 12",
+"ret": "2026-12-12"
+},
+"elmer soderblom": {
+"n": "Elmer Soderblom",
+"t": "PIT",
+"pos": "LW",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-12-08",
+"note": "IR. Expected to be out until at least Dec 12",
+"ret": "2026-12-12"
+},
+"ryan graves": {
+"n": "Ryan Graves",
+"t": "PIT",
+"pos": "D",
+"status": "IR",
+"what": "Knee",
+"since": "2026-11-28",
+"note": "IR. Expected to be out until at least Jan 1",
+"ret": "2027-01-01"
+},
+"igor chernyshov": {
+"n": "Igor Chernyshov",
+"t": "SJ",
+"pos": "LW",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-12-08",
+"note": "IR. Expected to be out until at least Dec 29",
+"ret": "2026-12-29"
+},
+"mackie samoskevich": {
+"n": "Mackie Samoskevich",
+"t": "SEA",
+"pos": "RW",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-12-10",
+"note": "IR. Expected to be out until at least Dec 22",
+"ret": "2026-12-22"
+},
+"berkly catton": {
+"n": "Berkly Catton",
+"t": "SEA",
+"pos": "C",
+"status": "IR",
+"what": "Knee",
+"since": "2026-12-02",
+"note": "IR. Expected to be out until at least May 1",
+"ret": "2027-05-01"
+},
+"jared mccann": {
+"n": "Jared McCann",
+"t": "SEA",
+"pos": "LW",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-10-25",
+"note": "IR. Expected to be out until at least Jan 2",
+"ret": "2027-01-02"
+},
+"robert thomas": {
+"n": "Robert Thomas",
+"t": "STL",
+"pos": "C",
+"status": "DTD",
+"what": "Lower Body",
+"since": "2026-12-10",
+"note": "Day-to-Day",
+"ret": ""
+},
+"dillon dube": {
+"n": "Dillon Dube",
+"t": "STL",
+"pos": "C",
+"status": "IR",
+"what": "Neck",
+"since": "2026-12-07",
+"note": "IR. Expected to be out until at least Jan 2",
+"ret": "2027-01-02"
+},
+"torey krug": {
+"n": "Torey Krug",
+"t": "STL",
+"pos": "D",
+"status": "IR",
+"what": "Ankle",
+"since": "2026-10-12",
+"note": "IR. Expected to be out until at least Jul 1",
+"ret": "2027-07-01"
+},
+"anthony cirelli": {
+"n": "Anthony Cirelli",
+"t": "TB",
+"pos": "C",
+"status": "O",
+"what": "Lower Body",
+"since": "2026-12-11",
+"note": "Expected to be out until at least Dec 12",
+"ret": "2026-12-12"
+},
+"brandon hagel": {
+"n": "Brandon Hagel",
+"t": "TB",
+"pos": "LW",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-11",
+"note": "IR. Expected to be out until at least Dec 13",
+"ret": "2026-12-13"
+},
+"nikita kucherov": {
+"n": "Nikita Kucherov",
+"t": "TB",
+"pos": "RW",
+"status": "O",
+"what": "Upper Body",
+"since": "2026-12-11",
+"note": "Expected to be out until at least Dec 13",
+"ret": "2026-12-13"
+},
+"sam o reilly": {
+"n": "Sam O'Reilly",
+"t": "TB",
+"pos": "RW",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-10",
+"note": "IR. Expected to be out until at least Dec 15",
+"ret": "2026-12-15"
+},
+"emil martinsen lilleberg": {
+"n": "Emil Martinsen Lilleberg",
+"t": "TB",
+"pos": "D",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-07",
+"note": "IR. Expected to be out until at least Jan 26",
+"ret": "2027-01-26"
+},
+"pontus holmberg": {
+"n": "Pontus Holmberg",
+"t": "TB",
+"pos": "RW",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-11-27",
+"note": "IR. Expected to be out until at least Dec 26",
+"ret": "2026-12-26"
+},
+"conor geekie": {
+"n": "Conor Geekie",
+"t": "TB",
+"pos": "C",
+"status": "IR",
+"what": "Shoulder",
+"since": "2026-11-24",
+"note": "IR. Expected to be out until at least Mar 30",
+"ret": "2027-03-30"
+},
+"oliver ekman larsson": {
+"n": "Oliver Ekman-Larsson",
+"t": "TOR",
+"pos": "D",
+"status": "DTD",
+"what": "Upper Body",
+"since": "2026-12-10",
+"note": "Day-to-Day",
+"ret": ""
+},
+"marshall rifai": {
+"n": "Marshall Rifai",
+"t": "TOR",
+"pos": "D",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-08",
+"note": "IR. Expected to be out until at least Dec 29",
+"ret": "2026-12-29"
+},
+"miles wood": {
+"n": "Miles Wood",
+"t": "TOR",
+"pos": "LW",
+"status": "IR",
+"what": "Undisclosed",
+"since": "2026-11-30",
+"note": "IR. Expected to be out until at least Dec 30",
+"ret": "2026-12-30"
+},
+"christopher tanev": {
+"n": "Christopher Tanev",
+"t": "TOR",
+"pos": "D",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-11-30",
+"note": "IR. Expected to be out until at least Jan 9",
+"ret": "2027-01-09"
+},
+"william villeneuve": {
+"n": "William Villeneuve",
+"t": "TOR",
+"pos": "D",
+"status": "IR",
+"what": "Knee",
+"since": "2026-11-24",
+"note": "IR. Expected to be out until at least Dec 30",
+"ret": "2026-12-30"
+},
+"elvis merzlikins": {
+"n": "Elvis Merzlikins",
+"t": "TOR",
+"pos": "G",
+"status": "IR",
+"what": "Shoulder",
+"since": "2026-11-24",
+"note": "IR. Expected to be out until at least Apr 3",
+"ret": "2027-04-03"
+},
+"max domi": {
+"n": "Max Domi",
+"t": "TOR",
+"pos": "C",
+"status": "IR",
+"what": "Back",
+"since": "2026-11-24",
+"note": "IR. Expected to be out until at least Apr 10",
+"ret": "2027-04-10"
+},
+"mikhail sergachev": {
+"n": "Mikhail Sergachev",
+"t": "UTA",
+"pos": "D",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-11-30",
+"note": "IR. Expected to be out until at least Dec 14",
+"ret": "2026-12-14"
+},
+"michael carcone": {
+"n": "Michael Carcone",
+"t": "UTA",
+"pos": "LW",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-11-25",
+"note": "IR. Expected to be out until at least Mar 21",
+"ret": "2027-03-21"
+},
+"maveric lamoureux": {
+"n": "Maveric Lamoureux",
+"t": "UTA",
+"pos": "D",
+"status": "IR",
+"what": "Shoulder",
+"since": "2026-09-28",
+"note": "IR. Expected to be out until at least Feb 12",
+"ret": "2027-02-12"
+},
+"jake debrusk": {
+"n": "Jake DeBrusk",
+"t": "VAN",
+"pos": "LW",
+"status": "DTD",
+"what": "Upper Body",
+"since": "2026-12-11",
+"note": "Day-to-Day",
+"ret": ""
+},
+"brendan gallagher": {
+"n": "Brendan Gallagher",
+"t": "VAN",
+"pos": "RW",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-07",
+"note": "IR. Expected to be out until at least Dec 16",
+"ret": "2026-12-16"
+},
+"zeev buium": {
+"n": "Zeev Buium",
+"t": "VAN",
+"pos": "D",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-12-07",
+"note": "IR. Expected to be out until at least Jan 2",
+"ret": "2027-01-02"
+},
+"elias pettersson": {
+"n": "Elias Pettersson",
+"t": "VAN",
+"pos": "C",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-12-07",
+"note": "IR. Expected to be out until at least Dec 26",
+"ret": "2026-12-26"
+},
+"guillaume brisebois": {
+"n": "Guillaume Brisebois",
+"t": "VAN",
+"pos": "D",
+"status": "IR",
+"what": "Undisclosed",
+"since": "2026-12-07",
+"note": "IR. Expected to be out until at least Dec 26",
+"ret": "2026-12-26"
+},
+"filip chytil": {
+"n": "Filip Chytil",
+"t": "VAN",
+"pos": "C",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-12-03",
+"note": "IR. Expected to be out until at least Dec 26",
+"ret": "2026-12-26"
+},
+"thatcher demko": {
+"n": "Thatcher Demko",
+"t": "VAN",
+"pos": "G",
+"status": "IR",
+"what": "Hip",
+"since": "2026-09-28",
+"note": "IR. Expected to be out until at least Dec 21",
+"ret": "2026-12-21"
+},
+"tomas hertl": {
+"n": "Tomas Hertl",
+"t": "VGK",
+"pos": "C",
+"status": "DTD",
+"what": "Undisclosed",
+"since": "2026-12-10",
+"note": "Day-to-Day",
+"ret": ""
+},
+"alex pietrangelo": {
+"n": "Alex Pietrangelo",
+"t": "VGK",
+"pos": "D",
+"status": "IR",
+"what": "Hip",
+"since": "2026-07-11",
+"note": "IR. Expected to be out until at least Jul 1",
+"ret": "2027-07-01"
+},
+"jordan kyrou": {
+"n": "Jordan Kyrou",
+"t": "WSH",
+"pos": "RW",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-12-11",
+"note": "IR. Expected to be out until at least Dec 12",
+"ret": "2026-12-12"
+},
+"jakob chychrun": {
+"n": "Jakob Chychrun",
+"t": "WSH",
+"pos": "D",
+"status": "IR",
+"what": "Upper Body",
+"since": "2026-12-10",
+"note": "IR. Expected to be out until at least Dec 26",
+"ret": "2026-12-26"
+},
+"alex iafallo": {
+"n": "Alex Iafallo",
+"t": "WPG",
+"pos": "LW",
+"status": "DTD",
+"what": "Lower Body",
+"since": "2026-12-11",
+"note": "Day-to-Day",
+"ret": ""
+},
+"mario ferraro": {
+"n": "Mario Ferraro",
+"t": "WPG",
+"pos": "D",
+"status": "DTD",
+"what": "Undisclosed",
+"since": "2026-12-10",
+"note": "Day-to-Day",
+"ret": ""
+},
+"dylan demelo": {
+"n": "Dylan DeMelo",
+"t": "WPG",
+"pos": "D",
+"status": "IR",
+"what": "Lower Body",
+"since": "2026-11-19",
+"note": "IR. Expected to be out until at least Dec 26",
+"ret": "2026-12-26"
+},
+"nick bjugstad": {
+"n": "Nick Bjugstad",
+"t": "WPG",
+"pos": "C",
+"status": "IR",
+"what": "Pectoral",
+"since": "2026-10-23",
+"note": "IR. Expected to be out until at least Mar 11",
+"ret": "2027-03-11"
+}
+}
+}
