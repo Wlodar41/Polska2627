@@ -1026,7 +1026,8 @@
   {"team": "mc", "week": 8, "date": "2026-11-21", "add": "Adam Fantilli", "drop": "Connor Bedard", "from": "2026-11-22"},
   {"team": "mm", "week": 9, "date": "2026-11-24", "add": "Mikael Granlund", "drop": "Jordan Kyrou", "from": "2026-11-25"},
   {"team": "bg", "week": 10, "date": "2026-12-03", "add": "Sean Walker", "drop": "Victor Hedman", "from": "2026-12-03"},
-  {"team": "bg", "week": 10, "date": "2026-12-03", "add": "Jack Quinn", "drop": "Zach Hyman", "from": "2026-12-03"}
+  {"team": "bg", "week": 10, "date": "2026-12-03", "add": "Jack Quinn", "drop": "Zach Hyman", "from": "2026-12-03"},
+  {"team": "no", "week": 11, "date": "2026-12-12", "add": "Jimmy Snuggerud", "drop": "Ivan Demidov", "from": "2026-12-12"}
  ],
  "out": [],
  "goalieGoals": []
