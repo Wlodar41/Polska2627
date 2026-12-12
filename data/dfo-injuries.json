@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-12T05:55:44+00:00",
+ "fetched": "2026-12-12T17:01:14+00:00",
  "source": "Daily Faceoff",
  "players": {
   "anton wahlberg": {
@@ -464,10 +464,10 @@
   "nikita zadorov": {
    "n": "Nikita Zadorov",
    "t": "BOS",
-   "st": "",
-   "det": "",
+   "st": "O",
+   "det": "Zadorov (right forearm fracture) underwent surgery and will be re-evaluated in two months.",
    "long": "",
-   "at": "2026-10-20",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
    "ro": [
     "d2",
@@ -558,22 +558,22 @@
    "link": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
    "ro": []
   },
-  "tanner jeannot": {
-   "n": "Tanner Jeannot",
-   "t": "BOS",
-   "st": "DTD",
-   "det": "Jeannot (illness) will be out vs. Tampa Bay on Thursday.",
-   "long": "Several players on the Bruins are battling illnesses right now, and as such, Jeannot will not play on Thursday. The 29-year-old Jeannot has eight points (2G / 6A), 42 penalty minutes, and 85 hits in 29 games this season.",
-   "at": "2026-12-10",
-   "link": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
-   "ro": []
-  },
   "will borgen": {
    "n": "Will Borgen",
    "t": "BOS",
    "st": "DTD",
    "det": "Borgen (illness) is out vs. Tampa Bay on Thursday.",
    "long": "Several players on the Bruins are battling illnesses right now, and as such, Borgen will not play on Thursday. The 30-year-old Borgen has been excellent in his first season with Boston, recording six points (2G / 4A) and a team-best +14 plus/minus.",
+   "at": "2026-12-10",
+   "link": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
+   "ro": []
+  },
+  "tanner jeannot": {
+   "n": "Tanner Jeannot",
+   "t": "BOS",
+   "st": "DTD",
+   "det": "Jeannot (illness) will be out vs. Tampa Bay on Thursday.",
+   "long": "Several players on the Bruins are battling illnesses right now, and as such, Jeannot will not play on Thursday. The 29-year-old Jeannot has eight points (2G / 6A), 42 penalty minutes, and 85 hits in 29 games this season.",
    "at": "2026-12-10",
    "link": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
    "ro": []
@@ -592,19 +592,6 @@
     "pk2"
    ]
   },
-  "jiri kulich": {
-   "n": "Jiri Kulich",
-   "t": "BUF",
-   "st": "",
-   "det": "Kulich will draw back into the Sabres lineup on Thursday.",
-   "long": "",
-   "at": "2026-11-12",
-   "link": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
-   "ro": [
-    "f1",
-    "pp2"
-   ]
-  },
   "tage thompson": {
    "n": "Tage Thompson",
    "t": "BUF",
@@ -612,6 +599,19 @@
    "det": "",
    "long": "",
    "at": "2026-04-15",
+   "link": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
+   "ro": [
+    "f1",
+    "pp1"
+   ]
+  },
+  "josh doan": {
+   "n": "Josh Doan",
+   "t": "BUF",
+   "st": "",
+   "det": "",
+   "long": "",
+   "at": "2026-10-08",
    "link": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
    "ro": [
     "f1",
@@ -631,18 +631,17 @@
     "pp2"
    ]
   },
-  "josh norris": {
-   "n": "Josh Norris",
+  "jiri kulich": {
+   "n": "Jiri Kulich",
    "t": "BUF",
-   "st": "DTD",
-   "det": "Norris (illness) will remain out vs. Edmonton on Thursday.",
-   "long": "Norris exited Buffalo's previous game with an illness and will not play on Thursday against the Edmonton Oilers. The 27-year-old forward has been a reliable offensive contributor when healthy over the past few seasons, but he has struggled in 2026-27, with only 11 points (8G / 3A) in 30 games.",
-   "at": "2026-12-10",
+   "st": "",
+   "det": "Kulich will draw back into the Sabres lineup on Thursday.",
+   "long": "",
+   "at": "2026-11-12",
    "link": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
    "ro": [
     "f2",
-    "pp2",
-    "pk2"
+    "pp2"
    ]
   },
   "jack quinn": {
@@ -658,16 +657,18 @@
     "pp1"
    ]
   },
-  "peyton krebs": {
-   "n": "Peyton Krebs",
+  "josh norris": {
+   "n": "Josh Norris",
    "t": "BUF",
-   "st": "",
-   "det": "",
-   "long": "",
-   "at": "2026-07-13",
+   "st": "DTD",
+   "det": "Norris (illness) will remain out vs. Edmonton on Thursday.",
+   "long": "Norris exited Buffalo's previous game with an illness and will not play on Thursday against the Edmonton Oilers. The 27-year-old forward has been a reliable offensive contributor when healthy over the past few seasons, but he has struggled in 2026-27, with only 11 points (8G / 3A) in 30 games.",
+   "at": "2026-12-10",
    "link": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
    "ro": [
-    "f3"
+    "f3",
+    "pp2",
+    "pk2"
    ]
   },
   "konsta helenius": {
@@ -683,17 +684,16 @@
     "pp2"
    ]
   },
-  "josh doan": {
-   "n": "Josh Doan",
+  "peyton krebs": {
+   "n": "Peyton Krebs",
    "t": "BUF",
    "st": "",
    "det": "",
    "long": "",
-   "at": "2026-10-08",
+   "at": "2026-07-13",
    "link": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
    "ro": [
-    "f3",
-    "pp1"
+    "f3"
    ]
   },
   "beck malenstyn": {
@@ -774,29 +774,17 @@
     "pk2"
    ]
   },
-  "conor timmins": {
-   "n": "Conor Timmins",
+  "braden schneider": {
+   "n": "Braden Schneider",
    "t": "BUF",
    "st": "",
-   "det": "",
+   "det": "Schneider is expected to make his Buffalo debut on Saturday.",
    "long": "",
-   "at": "2026-11-06",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
    "ro": [
     "d2",
-    "pk1"
-   ]
-  },
-  "zach metsa": {
-   "n": "Zach Metsa",
-   "t": "BUF",
-   "st": "",
-   "det": "Metsa will draw back into the lineup vs. Edmonton on Thursday.",
-   "long": "",
-   "at": "2026-12-10",
-   "link": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
-   "ro": [
-    "d3"
+    "pk2"
    ]
   },
   "louis crevier": {
@@ -808,17 +796,29 @@
    "at": "2026-11-22",
    "link": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
    "ro": [
-    "d3",
-    "pk2"
+    "d3"
    ]
   },
-  "colten ellis": {
-   "n": "Colten Ellis",
+  "conor timmins": {
+   "n": "Conor Timmins",
    "t": "BUF",
    "st": "",
-   "det": "Ellis will start vs. Edmonton on Thursday.",
+   "det": "",
    "long": "",
-   "at": "2026-12-10",
+   "at": "2026-11-06",
+   "link": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
+   "ro": [
+    "d3",
+    "pk1"
+   ]
+  },
+  "alex lyon": {
+   "n": "Alex Lyon",
+   "t": "BUF",
+   "st": "",
+   "det": "Lyon led the Sabres onto the ice for warmups.",
+   "long": "",
+   "at": "2026-11-21",
    "link": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
    "ro": [
     "g1"
@@ -828,9 +828,9 @@
    "n": "Ukko-Pekka Luukkonen",
    "t": "BUF",
    "st": "",
-   "det": "Luukkonen led the Sabres onto the ice for warmups.",
+   "det": "Luukkonen is expected to start Saturday v. Anaheim.",
    "long": "",
-   "at": "2026-12-06",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
    "ro": [
     "g2"
@@ -1461,10 +1461,10 @@
   "tyler bertuzzi": {
    "n": "Tyler Bertuzzi",
    "t": "CHI",
-   "st": "",
-   "det": "Bertuzzi (illness) is expected to return vs. Nashville on Thursday.",
+   "st": "DTD",
+   "det": "Bertuzzi (undisclosed) will be a game-time decision on Saturday.",
    "long": "",
-   "at": "2026-12-03",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
    "ro": [
     "f1",
@@ -1654,13 +1654,13 @@
     "pk2"
    ]
   },
-  "connor mackey": {
-   "n": "Connor Mackey",
+  "artyom levshunov": {
+   "n": "Artyom Levshunov",
    "t": "CHI",
    "st": "",
-   "det": "Mackey will make his season debut in Winnipeg on Thursday.",
+   "det": "Levshunov is expected to draw back into the lineup on Saturday.",
    "long": "",
-   "at": "2026-12-10",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
    "ro": [
     "d3"
@@ -1670,9 +1670,9 @@
    "n": "Spencer Knight",
    "t": "CHI",
    "st": "",
-   "det": "Knight led the Blackhawks onto the ice for warmups.",
+   "det": "Knight is expected to start Saturday vs. Utah.",
    "long": "",
-   "at": "2026-12-08",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
    "ro": [
     "g1"
@@ -1714,9 +1714,9 @@
    "n": "Patrick Kane",
    "t": "CHI",
    "st": "O",
-   "det": "Kane (lower-body) has a chance to return on Saturday vs. Utah.",
-   "long": "Kane has been sidelined for nearly three weeks and is targeting a return on Saturday. The veteran 38-year-old forward had been excellent offensively in recent games before his injury, scoring nine points (1G / 8A) over a six-game point streak.",
-   "at": "2026-12-11",
+   "det": "Kane (lower body) will remain out on Saturday.",
+   "long": "",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
    "ro": []
   },
@@ -1954,18 +1954,6 @@
     "pk2"
    ]
   },
-  "scott wedgewood": {
-   "n": "Scott Wedgewood",
-   "t": "COL",
-   "st": "",
-   "det": "Wedgewood (lower-body) is not likely to be an option on Saturday vs. Washington.",
-   "long": "",
-   "at": "2026-12-10",
-   "link": "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations",
-   "ro": [
-    "g1"
-   ]
-  },
   "ilya nabokov": {
    "n": "Ilya Nabokov",
    "t": "COL",
@@ -1973,6 +1961,18 @@
    "det": "Nabokov led the Avalanche onto the ice for warmups.",
    "long": "",
    "at": "2026-12-08",
+   "link": "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations",
+   "ro": [
+    "g1"
+   ]
+  },
+  "scott wedgewood": {
+   "n": "Scott Wedgewood",
+   "t": "COL",
+   "st": "",
+   "det": "Wedgewood (lower-body) is not likely to be an option on Saturday vs. Washington.",
+   "long": "",
+   "at": "2026-12-10",
    "link": "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations",
    "ro": [
     "g2"
@@ -2204,13 +2204,13 @@
     "pp2"
    ]
   },
-  "dante fabbro": {
-   "n": "Dante Fabbro",
+  "jake christiansen": {
+   "n": "Jake Christiansen",
    "t": "CBJ",
    "st": "",
-   "det": "Fabbro will draw into the Blue Jackets' lineup on Saturday.",
+   "det": "Christiansen will draw into the lineup on Saturday.",
    "long": "",
-   "at": "2026-11-21",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
    "ro": [
     "d2",
@@ -2242,6 +2242,18 @@
     "pk2"
    ]
   },
+  "cam talbot": {
+   "n": "Cam Talbot",
+   "t": "CBJ",
+   "st": "",
+   "det": "Talbot will start Saturday vs. Montreal.",
+   "long": "",
+   "at": "2026-12-12",
+   "link": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
+   "ro": [
+    "g1"
+   ]
+  },
   "jet greaves": {
    "n": "Jet Greaves",
    "t": "CBJ",
@@ -2249,18 +2261,6 @@
    "det": "Greaves will start vs. Minnesota on Thursday.",
    "long": "",
    "at": "2026-12-10",
-   "link": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
-   "ro": [
-    "g1"
-   ]
-  },
-  "cam talbot": {
-   "n": "Cam Talbot",
-   "t": "CBJ",
-   "st": "",
-   "det": "Talbot will start in Nashville on Saturday.",
-   "long": "",
-   "at": "2026-12-05",
    "link": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
    "ro": [
     "g2"
@@ -2514,9 +2514,9 @@
    "n": "Jake Oettinger",
    "t": "DAL",
    "st": "",
-   "det": "Oettinger will start vs. Toronto on Wednesday.",
+   "det": "Oettinger will start Saturday vs. St. Louis.",
    "long": "",
-   "at": "2026-12-09",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
    "ro": [
     "g1"
@@ -2784,13 +2784,13 @@
     "pk1"
    ]
   },
-  "anton johansson": {
-   "n": "Anton Johansson",
+  "william wallinder": {
+   "n": "William Wallinder",
    "t": "DET",
    "st": "",
-   "det": "",
+   "det": "Wallinder (upper-body) is cleared to return vs. New Jersey on Wednesday.",
    "long": "",
-   "at": "2026-03-29",
+   "at": "2026-12-07",
    "link": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations",
    "ro": [
     "d3"
@@ -2820,13 +2820,13 @@
     "g2"
    ]
   },
-  "william wallinder": {
-   "n": "William Wallinder",
+  "anton johansson": {
+   "n": "Anton Johansson",
    "t": "DET",
    "st": "",
-   "det": "Wallinder (upper-body) is cleared to return vs. New Jersey on Wednesday.",
+   "det": "",
    "long": "",
-   "at": "2026-12-07",
+   "at": "2026-03-29",
    "link": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations",
    "ro": [
     "d4"
@@ -2980,17 +2980,16 @@
     "pk1"
    ]
   },
-  "viljami marjala": {
-   "n": "Viljami Marjala",
+  "max jones": {
+   "n": "Max Jones",
    "t": "EDM",
    "st": "",
-   "det": "Marjala will make his NHL debut on Sunday.",
+   "det": "Jones is expected to draw into the lineup on Saturday.",
    "long": "",
-   "at": "2026-12-06",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "ro": [
-    "f4",
-    "pp2"
+    "f4"
    ]
   },
   "owen michaels": {
@@ -3002,7 +3001,8 @@
    "at": "2026-07-07",
    "link": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "ro": [
-    "f4"
+    "f4",
+    "pp2"
    ]
   },
   "trent frederic": {
@@ -3100,9 +3100,9 @@
    "n": "Devon Levi",
    "t": "EDM",
    "st": "",
-   "det": "Levi will start in Minnesota on Tuesday.",
+   "det": "Levi will start Saturday in Ottawa.",
    "long": "",
-   "at": "2026-12-08",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "ro": [
     "g1"
@@ -3160,17 +3160,17 @@
    "link": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "ro": []
   },
-  "brady tkachuk": {
-   "n": "Brady Tkachuk",
+  "carter verhaeghe": {
+   "n": "Carter Verhaeghe",
    "t": "FLA",
    "st": "",
    "det": "",
    "long": "",
-   "at": "2026-09-23",
+   "at": "2026-04-15",
    "link": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
    "ro": [
     "f1",
-    "pp1"
+    "pp2"
    ]
   },
   "aleksander barkov": {
@@ -3201,17 +3201,17 @@
     "pk2"
    ]
   },
-  "carter verhaeghe": {
-   "n": "Carter Verhaeghe",
+  "brady tkachuk": {
+   "n": "Brady Tkachuk",
    "t": "FLA",
    "st": "",
    "det": "",
    "long": "",
-   "at": "2026-04-15",
+   "at": "2026-09-23",
    "link": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
    "ro": [
     "f2",
-    "pp2"
+    "pp1"
    ]
   },
   "sam bennett": {
@@ -3280,13 +3280,25 @@
     "pp2"
    ]
   },
-  "bokondji imama": {
-   "n": "Bokondji Imama",
+  "garnet hathaway": {
+   "n": "Garnet Hathaway",
    "t": "FLA",
-   "st": "",
-   "det": "",
+   "st": "O",
+   "det": "Hathaway (lower-body) is likely back on Florida's next road trip.",
+   "long": "Hathaway has not played in two weeks, but appears to be nearing a return. The 35-year-old Hathaway has produced decent offence in a bottom-six role in recent seasons, but he has struggled immensely in his first year with the Panthers, scoring just one assist in 26 games.",
+   "at": "2026-12-10",
+   "link": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
+   "ro": [
+    "f4"
+   ]
+  },
+  "lars eller": {
+   "n": "Lars Eller",
+   "t": "FLA",
+   "st": "DTD",
+   "det": "Eller (undisclosed) is out vs. Pittsburgh on Thursday.",
    "long": "",
-   "at": "2026-07-01",
+   "at": "2026-12-10",
    "link": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
    "ro": [
     "f4"
@@ -3406,18 +3418,6 @@
     "g2"
    ]
   },
-  "radko gudas": {
-   "n": "Radko Gudas",
-   "t": "FLA",
-   "st": "",
-   "det": "Gudas is expected to draw back into the lineup vs. Pittsburgh on Thursday.",
-   "long": "",
-   "at": "2026-12-10",
-   "link": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
-   "ro": [
-    "d4"
-   ]
-  },
   "jonah gadjovich": {
    "n": "Jonah Gadjovich",
    "t": "FLA",
@@ -3425,26 +3425,6 @@
    "det": "Gadjovich will have surgery on his upper-body injury and will miss three months.",
    "long": "",
    "at": "2025-11-08",
-   "link": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
-   "ro": []
-  },
-  "garnet hathaway": {
-   "n": "Garnet Hathaway",
-   "t": "FLA",
-   "st": "O",
-   "det": "Hathaway (lower-body) is likely back on Florida's next road trip.",
-   "long": "Hathaway has not played in two weeks, but appears to be nearing a return. The 35-year-old Hathaway has produced decent offence in a bottom-six role in recent seasons, but he has struggled immensely in his first year with the Panthers, scoring just one assist in 26 games.",
-   "at": "2026-12-10",
-   "link": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
-   "ro": []
-  },
-  "lars eller": {
-   "n": "Lars Eller",
-   "t": "FLA",
-   "st": "DTD",
-   "det": "Eller (undisclosed) is out vs. Pittsburgh on Thursday.",
-   "long": "",
-   "at": "2026-12-10",
    "link": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
    "ro": []
   },
@@ -3497,7 +3477,7 @@
    "link": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
    "ro": [
     "f2",
-    "pp2"
+    "pp1"
    ]
   },
   "alex turcotte": {
@@ -3522,7 +3502,7 @@
    "link": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
    "ro": [
     "f2",
-    "pp1"
+    "pp2"
    ]
   },
   "trevor moore": {
@@ -3682,18 +3662,6 @@
     "pk2"
    ]
   },
-  "darcy kuemper": {
-   "n": "Darcy Kuemper",
-   "t": "LA",
-   "st": "",
-   "det": "Kuemper led the Kings onto the ice for warmups.",
-   "long": "",
-   "at": "2026-12-11",
-   "link": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
-   "ro": [
-    "g1"
-   ]
-  },
   "anton forsberg": {
    "n": "Anton Forsberg",
    "t": "LA",
@@ -3701,6 +3669,18 @@
    "det": "Forsberg will start vs. Utah on Saturday.",
    "long": "",
    "at": "2026-12-05",
+   "link": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
+   "ro": [
+    "g1"
+   ]
+  },
+  "darcy kuemper": {
+   "n": "Darcy Kuemper",
+   "t": "LA",
+   "st": "",
+   "det": "Kuemper led the Kings onto the ice for warmups.",
+   "long": "",
+   "at": "2026-12-11",
    "link": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
    "ro": [
     "g2"
@@ -4224,9 +4204,9 @@
    "n": "Kaiden Guhle",
    "t": "MTL",
    "st": "",
-   "det": "Guhle (upper-body) will not travel to Columbus for Montreal's upcoming road trip.",
+   "det": "Guhle (upper body) has been placed on IR.",
    "long": "",
-   "at": "2026-12-11",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
    "ro": [
     "d2",
@@ -4296,9 +4276,9 @@
    "n": "Zack Bolduc",
    "t": "MTL",
    "st": "O",
-   "det": "Bolduc (undisclosed) is expected to remain sidelined for another week.",
+   "det": "Bolduc (undisclosed) has been activated from IR.",
    "long": "",
-   "at": "2026-12-06",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
    "ro": []
   },
@@ -4828,9 +4808,9 @@
    "n": "Connor Hellebuyck",
    "t": "NJ",
    "st": "",
-   "det": "Hellebuyck led the Devils onto the ice for warmups.",
+   "det": "Hellebuyck will start Saturday in Boston.",
    "long": "",
-   "at": "2026-12-09",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
    "ro": [
     "g1"
@@ -5762,9 +5742,9 @@
    "n": "Linus Ullmark",
    "t": "OTT",
    "st": "",
-   "det": "Ullmark will start vs. Vegas on Thursday.",
+   "det": "Ullmark will start Saturday vs. Edmonton.",
    "long": "",
-   "at": "2026-12-10",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/ottawa-senators/line-combinations",
    "ro": [
     "g1"
@@ -6131,16 +6111,17 @@
     "pk2"
    ]
   },
-  "nicholas robertson": {
-   "n": "Nicholas Robertson",
+  "tommy novak": {
+   "n": "Tommy Novak",
    "t": "PIT",
    "st": "",
-   "det": "Robertson (lower-body) will return in Florida on Thursday.",
+   "det": "",
    "long": "",
-   "at": "2026-12-10",
+   "at": "2026-07-31",
    "link": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
    "ro": [
-    "f2"
+    "f2",
+    "pp2"
    ]
   },
   "ben kindel": {
@@ -6178,17 +6159,16 @@
    "at": "",
    "link": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
    "ro": [
-    "f3",
-    "pp2"
+    "f3"
    ]
   },
-  "tommy novak": {
-   "n": "Tommy Novak",
+  "hendrix lapierre": {
+   "n": "Hendrix Lapierre",
    "t": "PIT",
    "st": "",
-   "det": "",
+   "det": "Lapierre will be a healthy scratch vs. Florida on Thursday.",
    "long": "",
-   "at": "2026-07-31",
+   "at": "2026-12-10",
    "link": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
    "ro": [
     "f3",
@@ -6234,29 +6214,28 @@
     "pk1"
    ]
   },
-  "atley calvert": {
-   "n": "Atley Calvert",
+  "nicholas robertson": {
+   "n": "Nicholas Robertson",
    "t": "PIT",
    "st": "",
-   "det": "Calvert is expected to make his NHL debut in Buffalo on Friday.",
+   "det": "Robertson (lower-body) will return in Florida on Thursday.",
    "long": "",
-   "at": "2026-11-27",
+   "at": "2026-12-10",
    "link": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
    "ro": [
     "f4"
    ]
   },
-  "trevor van riemsdyk": {
-   "n": "Trevor van Riemsdyk",
+  "spencer stastney": {
+   "n": "Spencer Stastney",
    "t": "PIT",
-   "st": "DTD",
-   "det": "van Reimsdyk (upper-body) missed practice on Friday and is considered day-to-day.",
-   "long": "Van Riemsdyk missed a month earlier this season with a lower-body injury and is currently dealing with an upper-body ailment. The 35-year-old defenseman has been limited to 17 games and has two assists.",
-   "at": "2026-12-11",
+   "st": "",
+   "det": "Stastney will be a healthy scratch on Sunday.",
+   "long": "",
+   "at": "2026-12-06",
    "link": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
    "ro": [
-    "d1",
-    "pk2"
+    "d1"
    ]
   },
   "erik karlsson": {
@@ -6272,32 +6251,6 @@
     "pp1"
    ]
   },
-  "declan carlile": {
-   "n": "Declan Carlile",
-   "t": "PIT",
-   "st": "",
-   "det": "Carlile will be back in the Penguins lineup on Sunday.",
-   "long": "",
-   "at": "2026-12-06",
-   "link": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
-   "ro": [
-    "d2"
-   ]
-  },
-  "kris letang": {
-   "n": "Kris Letang",
-   "t": "PIT",
-   "st": "",
-   "det": "",
-   "long": "",
-   "at": "2026-04-14",
-   "link": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
-   "ro": [
-    "d2",
-    "pp2",
-    "pk2"
-   ]
-  },
   "samuel girard": {
    "n": "Samuel Girard",
    "t": "PIT",
@@ -6307,7 +6260,7 @@
    "at": "2026-10-29",
    "link": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
    "ro": [
-    "d3",
+    "d2",
     "pk1"
    ]
   },
@@ -6320,20 +6273,35 @@
    "at": "2026-11-03",
    "link": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
    "ro": [
-    "d3",
+    "d2",
     "pk1"
    ]
   },
-  "sergei murashov": {
-   "n": "Sergei Murashov",
+  "declan carlile": {
+   "n": "Declan Carlile",
    "t": "PIT",
    "st": "",
-   "det": "Murashov will start vs. Chicago on Tuesday.",
+   "det": "Carlile will be back in the Penguins lineup on Sunday.",
    "long": "",
-   "at": "2026-12-08",
+   "at": "2026-12-06",
    "link": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
    "ro": [
-    "g1"
+    "d3",
+    "pk2"
+   ]
+  },
+  "kris letang": {
+   "n": "Kris Letang",
+   "t": "PIT",
+   "st": "",
+   "det": "",
+   "long": "",
+   "at": "2026-04-14",
+   "link": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
+   "ro": [
+    "d3",
+    "pp2",
+    "pk2"
    ]
   },
   "arturs silovs": {
@@ -6343,6 +6311,18 @@
    "det": "Silovs will start in Florida on Thursday.",
    "long": "",
    "at": "2026-12-10",
+   "link": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
+   "ro": [
+    "g1"
+   ]
+  },
+  "sergei murashov": {
+   "n": "Sergei Murashov",
+   "t": "PIT",
+   "st": "",
+   "det": "Murashov will start vs. Chicago on Tuesday.",
+   "long": "",
+   "at": "2026-12-08",
    "link": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
    "ro": [
     "g2"
@@ -6375,6 +6355,16 @@
    "det": "Soderblom (upper-body) returned to practice in a non-contact jersey on Friday.",
    "long": "Soderblom has been sidelined for six weeks with an upper-body injury, but he is nearing a return after practicing on Friday. The 25-year-old 6'8 Swedish forward had one assist in six games before his injury.",
    "at": "2026-12-04",
+   "link": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
+   "ro": []
+  },
+  "trevor van riemsdyk": {
+   "n": "Trevor van Riemsdyk",
+   "t": "PIT",
+   "st": "DTD",
+   "det": "van Reimsdyk (upper-body) missed practice on Friday and is considered day-to-day.",
+   "long": "Van Riemsdyk missed a month earlier this season with a lower-body injury and is currently dealing with an upper-body ailment. The 35-year-old defenseman has been limited to 17 games and has two assists.",
+   "at": "2026-12-11",
    "link": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
    "ro": []
   },
@@ -6890,13 +6880,13 @@
     "pk1"
    ]
   },
-  "nikke kokko": {
-   "n": "Nikke Kokko",
+  "philipp grubauer": {
+   "n": "Philipp Grubauer",
    "t": "SEA",
    "st": "",
-   "det": "Kokko led the Kraken onto the ice for warmups.",
+   "det": "Grubauer (upper body) has been activated from IR.",
    "long": "",
-   "at": "2026-12-08",
+   "at": "2026-12-12",
    "link": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
    "ro": [
     "g1"
@@ -6934,16 +6924,6 @@
    "link": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
    "ro": []
   },
-  "philipp grubauer": {
-   "n": "Philipp Grubauer",
-   "t": "SEA",
-   "st": "IR",
-   "det": "Grubauer (upper-body) has been placed on IR.",
-   "long": "",
-   "at": "2026-11-28",
-   "link": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
-   "ro": []
-  },
   "mackie samoskevich": {
    "n": "Mackie Samoskevich",
    "t": "SEA",
@@ -6967,18 +6947,17 @@
     "pp1"
    ]
   },
-  "robert thomas": {
-   "n": "Robert Thomas",
+  "mason mctavish": {
+   "n": "Mason McTavish",
    "t": "STL",
-   "st": "DTD",
-   "det": "Thomas (lower-body) is considered day-to-day.",
-   "long": "Thomas exited Thursday's 3-1 loss to the Utah Mammoth late in the first period with a lower-body injury. The 27-year-old Thomas is having a terrific offensive season, pacing for a career-high in point production, with 35 points (6G / 29A) in 32 games. The team hasn't provided specifics on Thomas' injury, but it doesn't appear to be a long-term concern.",
-   "at": "2026-12-11",
+   "st": "",
+   "det": "",
+   "long": "",
+   "at": "2026-11-07",
    "link": "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations",
    "ro": [
     "f1",
-    "pp1",
-    "pk1"
+    "pp1"
    ]
   },
   "jimmy snuggerud": {
@@ -7007,17 +6986,17 @@
     "pp2"
    ]
   },
-  "mason mctavish": {
-   "n": "Mason McTavish",
+  "connor mcmichael": {
+   "n": "Connor McMichael",
    "t": "STL",
    "st": "",
-   "det": "",
+   "det": "McMichael will be a healthy scratch vs. Colorado on Tuesday.",
    "long": "",
-   "at": "2026-11-07",
+   "at": "2026-12-08",
    "link": "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations",
    "ro": [
     "f2",
-    "pp1"
+    "pp2"
    ]
   },
   "otto stenberg": {
@@ -7055,8 +7034,8 @@
    "link": "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations",
    "ro": [
     "f3",
-    "pp2",
-    "pk2"
+    "pp1",
+    "pk1"
    ]
   },
   "jonatan berggren": {
@@ -7094,7 +7073,8 @@
    "link": "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations",
    "ro": [
     "f4",
-    "pp2"
+    "pp2",
+    "pk2"
    ]
   },
   "ross johnston": {
@@ -7219,6 +7199,16 @@
    "det": "Dube will be re-evaluated in eight weeks after suffering a neck injury vs. San Jose.",
    "long": "",
    "at": "2026-10-10",
+   "link": "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations",
+   "ro": []
+  },
+  "robert thomas": {
+   "n": "Robert Thomas",
+   "t": "STL",
+   "st": "DTD",
+   "det": "Thomas (lower-body) is considered day-to-day.",
+   "long": "Thomas exited Thursday's 3-1 loss to the Utah Mammoth late in the first period with a lower-body injury. The 27-year-old Thomas is having a terrific offensive season, pacing for a career-high in point production, with 35 points (6G / 29A) in 32 games. The team hasn't provided specifics on Thomas' injury, but it doesn't appear to be a long-term concern.",
+   "at": "2026-12-11",
    "link": "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations",
    "ro": []
   },
@@ -8102,18 +8092,6 @@
     "pk2"
    ]
   },
-  "sebastian cossa": {
-   "n": "Sebastian Cossa",
-   "t": "UTA",
-   "st": "",
-   "det": "Cossa led the Mammoth onto the ice for warmups.",
-   "long": "",
-   "at": "2026-12-03",
-   "link": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
-   "ro": [
-    "g1"
-   ]
-  },
   "karel vejmelka": {
    "n": "Karel Vejmelka",
    "t": "UTA",
@@ -8121,6 +8099,18 @@
    "det": "Vejmelka led the Mammoth onto the ice for warmups.",
    "long": "",
    "at": "2026-12-10",
+   "link": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
+   "ro": [
+    "g1"
+   ]
+  },
+  "sebastian cossa": {
+   "n": "Sebastian Cossa",
+   "t": "UTA",
+   "st": "",
+   "det": "Cossa led the Mammoth onto the ice for warmups.",
+   "long": "",
+   "at": "2026-12-03",
    "link": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
    "ro": [
     "g2"
@@ -8380,18 +8370,6 @@
     "pk2"
    ]
   },
-  "leevi merilainen": {
-   "n": "Leevi Merilainen",
-   "t": "VAN",
-   "st": "",
-   "det": "Merilainen led the Canucks onto the ice for warmups.",
-   "long": "",
-   "at": "2026-12-10",
-   "link": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
-   "ro": [
-    "g1"
-   ]
-  },
   "kevin lankinen": {
    "n": "Kevin Lankinen",
    "t": "VAN",
@@ -8399,6 +8377,18 @@
    "det": "Lankinen will start vs. Dallas on Saturday.",
    "long": "",
    "at": "2026-12-05",
+   "link": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
+   "ro": [
+    "g1"
+   ]
+  },
+  "leevi merilainen": {
+   "n": "Leevi Merilainen",
+   "t": "VAN",
+   "st": "",
+   "det": "Merilainen led the Canucks onto the ice for warmups.",
+   "long": "",
+   "at": "2026-12-10",
    "link": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
    "ro": [
     "g2"
@@ -8536,6 +8526,19 @@
     "pk1"
    ]
   },
+  "victor olofsson": {
+   "n": "Victor Olofsson",
+   "t": "VGK",
+   "st": "",
+   "det": "",
+   "long": "",
+   "at": "2026-11-05",
+   "link": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
+   "ro": [
+    "f3",
+    "pp1"
+   ]
+  },
   "brett howden": {
    "n": "Brett Howden",
    "t": "VGK",
@@ -8548,29 +8551,17 @@
     "f3"
    ]
   },
-  "tomas hertl": {
-   "n": "Tomas Hertl",
-   "t": "VGK",
-   "st": "DTD",
-   "det": "Hertl (upper-body) left Thursday's game vs. Ottawa and did not return.",
-   "long": "Hertl played only 7:11 on ice in Thursday's 5-2 loss to the Ottawa Senators before exiting with an upper-body injury. The 33-year-old Czech forward has 25 points (12G / 13A) in 33 games this season. The team has yet to provide an update on Hertl's status.",
-   "at": "2026-12-11",
-   "link": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
-   "ro": [
-    "f3"
-   ]
-  },
-  "victor olofsson": {
-   "n": "Victor Olofsson",
+  "braeden bowman": {
+   "n": "Braeden Bowman",
    "t": "VGK",
    "st": "",
-   "det": "",
+   "det": "Bowman will be back in the Golden Knights lineup on Thursday.",
    "long": "",
-   "at": "2026-11-05",
+   "at": "2026-12-10",
    "link": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
    "ro": [
     "f3",
-    "pp1"
+    "pp2"
    ]
   },
   "raphael lavoie": {
@@ -8597,17 +8588,16 @@
     "f4"
    ]
   },
-  "braeden bowman": {
-   "n": "Braeden Bowman",
+  "marc gatcomb": {
+   "n": "Marc Gatcomb",
    "t": "VGK",
    "st": "",
-   "det": "Bowman will be back in the Golden Knights lineup on Thursday.",
+   "det": "Gatcomb will be a healthy scratch on Thursday.",
    "long": "",
    "at": "2026-12-10",
    "link": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
    "ro": [
-    "f4",
-    "pp2"
+    "f4"
    ]
   },
   "brayden mcnabb": {
@@ -8688,18 +8678,6 @@
     "pk2"
    ]
   },
-  "carter hart": {
-   "n": "Carter Hart",
-   "t": "VGK",
-   "st": "",
-   "det": "Hart will start in Ottawa on Thursday.",
-   "long": "",
-   "at": "2026-12-10",
-   "link": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
-   "ro": [
-    "g1"
-   ]
-  },
   "adin hill": {
    "n": "Adin Hill",
    "t": "VGK",
@@ -8709,8 +8687,30 @@
    "at": "2026-12-08",
    "link": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
    "ro": [
+    "g1"
+   ]
+  },
+  "carter hart": {
+   "n": "Carter Hart",
+   "t": "VGK",
+   "st": "",
+   "det": "Hart will start in Ottawa on Thursday.",
+   "long": "",
+   "at": "2026-12-10",
+   "link": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
+   "ro": [
     "g2"
    ]
+  },
+  "tomas hertl": {
+   "n": "Tomas Hertl",
+   "t": "VGK",
+   "st": "DTD",
+   "det": "Hertl (upper-body) left Thursday's game vs. Ottawa and did not return.",
+   "long": "Hertl played only 7:11 on ice in Thursday's 5-2 loss to the Ottawa Senators before exiting with an upper-body injury. The 33-year-old Czech forward has 25 points (12G / 13A) in 33 games this season. The team has yet to provide an update on Hertl's status.",
+   "at": "2026-12-11",
+   "link": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
+   "ro": []
   },
   "aliaksei protas": {
    "n": "Aliaksei Protas",
