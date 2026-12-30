@@ -55,7 +55,7 @@ def page(slug):
 def scrape(pause=1.0):
     first = page("anaheim-ducks")
     slugs = [t.get("slug") or re.sub(r"[^a-z]+", "-", t.get("name", "").lower()).strip("-")
-             for t in first.get("sortedTeams") or []]
+             for t in first.get("nhlTeams") or first.get("sortedTeams") or []]   # renamed on the site about 16 Dec 2026
     out, seen = {}, 0
     for i, slug in enumerate(slugs):
         pp = first if slug == "anaheim-ducks" else None

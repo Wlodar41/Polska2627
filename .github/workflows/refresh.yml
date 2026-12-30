@@ -1,9 +1,8 @@
 name: Refresh the numbers
 
 # The pool scores off real NHL lines, so the site is only as fresh as the last run of this.
-# NHL nights run roughly 23:00-06:00 UTC, so it looks every 5 minutes through them (the fastest GitHub's schedule allows) and once in
-# the afternoon for anything that finished late or was corrected.  GitHub can run a scheduled job
-# a few minutes late, which is fine: nothing here depends on the clock, only on what is final.
+# Something outside GitHub starts it every 5 minutes, day and night, with Christopher's "polska cron" token (seen in the
+# run list, 29 Dec 2026).  If that token is deleted or ends, the site stops updating.
 #
 # It does two things and then gets out of the way:
 #   build/nhl_boxscores.py   tonight's lines into cache/box2627/<date>.json (settled nights are skipped)
@@ -11,8 +10,7 @@ name: Refresh the numbers
 # Nothing happens at all until data/league-2627.json says "live": true, so this can sit armed
 # through the pre-season without touching the page.
 
-# The schedule is off (30 Sep 2026): the job on Christopher's PC (build/local_refresh.py) keeps the site live,
-# and this one's extra pushes kept cancelling GitHub Pages deploys so nothing went live.  Run it by hand if the PC is off.
+# GitHub's own schedule is off (30 Sep 2026).  It can also be started by hand from the Actions tab.
 on:
   workflow_dispatch:
 
@@ -27,9 +25,11 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2      # with 1, the amend below makes a commit with no parent, which wiped main's history
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -44,6 +44,9 @@ jobs:
 
       - name: Assemble them into the page
         run: python build/live_2627.py --page index.html --stamp
+
+      - name: Check the page before it goes live (a page that fails is not pushed)
+        run: python build/check_page.py index.html
 
       - name: Push, if anything actually moved
         run: |
@@ -64,3 +67,7 @@ jobs:
             git commit -q -m "$msg"
             git push
           fi
+
+      - name: Once a day, fail when a source has not been read for 2 days (GitHub emails about it)
+        run: |
+          if [ "$(date -u +%H)" = "17" ] && [ "$(date -u +%-M)" -lt 5 ]; then python build/check_page.py --sources; fi
