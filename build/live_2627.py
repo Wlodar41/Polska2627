@@ -248,21 +248,42 @@ def nhl_rosters(max_age_h=20):
     return out
 
 
+LAST_SEASON = HERE / "cache" / "last-season-2526.json"
+
+
 def last_season_pool():
-    """id -> name, position, team for everyone who played an NHL regular season game last year: two calls.
-    Catches the players the club rosters leave out, such as anyone on injured reserve."""
-    out = {}
-    q = "?limit=-1&cayenneExp=seasonId=20252026%20and%20gameTypeId=2"
-    for kind, name in (("skater", "skaterFullName"), ("goalie", "goalieFullName")):
+    """id -> name, position, team for everyone who played an NHL regular season game last year.
+    Catches the players the club rosters leave out, such as anyone on injured reserve.  That season is over, so its
+    list is kept in cache/ and the NHL is asked only when the file is missing.  The NHL's stats address now refuses
+    limit=-1 and a query it does not know (found 29 Dec 2026), so this asks the way nhl.com does, 100 rows at a time."""
+    if LAST_SEASON.exists():
         try:
-            rows = get(f"https://api.nhle.com/stats/rest/en/{kind}/summary{q}")["data"]
+            return {int(k): v for k, v in json.loads(LAST_SEASON.read_text(encoding="utf-8")).items()}
+        except (ValueError, OSError):
+            pass
+    out, whole = {}, True
+    for kind, name in (("skater", "skaterFullName"), ("goalie", "goalieFullName")):
+        rows, total = [], 1
+        try:
+            while len(rows) < total:
+                got = get(f"https://api.nhle.com/stats/rest/en/{kind}/summary?isAggregate=false&isGame=false"
+                          f"&start={len(rows)}&limit=100"
+                          "&sort=%5B%7B%22property%22:%22playerId%22,%22direction%22:%22ASC%22%7D%5D"
+                          "&cayenneExp=gameTypeId=2%20and%20seasonId%3C=20252026%20and%20seasonId%3E=20252026")
+                total = got["total"]
+                if not got["data"]:
+                    raise ValueError("the list stopped early")
+                rows += got["data"]
         except Exception as e:
             print(f"  last season's {kind}s skipped ({type(e).__name__})")
+            whole = False
             continue
         for r in rows:
             ab = (r.get("teamAbbrevs") or "").split(",")[-1].strip()
             out[int(r["playerId"])] = {"n": r.get(name, ""), "pos": "G" if kind == "goalie" else r.get("positionCode", "C"),
                                        "t": FIX.get(ab, ab), "hs": ""}
+    if whole:                                              # half a list is used once, never kept
+        LAST_SEASON.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return out
 
 
