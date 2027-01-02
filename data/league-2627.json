@@ -1029,7 +1029,10 @@
   {"team": "bg", "week": 10, "date": "2026-12-03", "add": "Jack Quinn", "drop": "Zach Hyman", "from": "2026-12-03"},
   {"team": "no", "week": 11, "date": "2026-12-12", "add": "Jimmy Snuggerud", "drop": "Ivan Demidov", "from": "2026-12-12"},
   {"team": "aa", "week": 12, "date": "2026-12-16", "add": 8482809, "drop": "Dylan Strome", "from": "2026-12-16", "why": "Trade: Dylan Strome for Jackson Blake"},
-  {"team": "st", "week": 14, "date": "2026-12-28", "add": "Zach Benson", "drop": 8480012, "from": "2026-12-28"}
+  {"team": "st", "week": 14, "date": "2026-12-28", "add": "Zach Benson", "drop": 8480012, "from": "2026-12-28"},
+  {"team": "ee", "week": 14, "date": "2026-12-31", "add": "Adin Hill", "drop": "Carter Hart", "from": "2027-01-01"},
+  {"team": "ee", "week": 14, "date": "2027-01-01", "add": "Tristan Luneau", "drop": "Rasmus Andersson", "from": "2027-01-02"},
+  {"team": "aa", "week": 14, "date": "2027-01-01", "add": "Alex Laferriere", "drop": "Juraj Slafkovsky", "from": "2027-01-02"}
  ],
  "out": [],
  "goalieGoals": []
